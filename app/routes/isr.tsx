@@ -48,7 +48,7 @@ export async function loader() {
 export const headers: HeadersFunction = ({ loaderHeaders }) => loaderHeaders;
 
 // Single Fetch companion route co-cached & co-invalidated automatically:
-// GET /isr      -> HTML (X-ESA-Cache: MISS -> HIT)
+// GET /isr      -> HTML (cached at edge L1 / PCG L2)
 // GET /isr.data -> Single Fetch payload (co-invalidated on POST /__esa_revalidate)`;
 
 export default function IsrPage() {
