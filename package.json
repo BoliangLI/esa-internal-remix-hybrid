@@ -9,7 +9,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@alicloud-esa/functions": "^0.1.0",
+    "@alicloud-esa/functions": "^0.1.1-beta.0",
     "@remix-run/node": "^2.17.5",
     "@remix-run/react": "^2.17.5",
     "isbot": "^4.4.0",
